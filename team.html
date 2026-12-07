@@ -211,6 +211,35 @@ t=w.setTimeout(load,3500);})(window,document,'script','dataLayer','GTM-MJTW9WQ3'
         }
     }, false);
 </script>
+<!-- Lead source: first touch (Dec 2026). Most visits carry no UTM tags (Google, ChatGPT, LinkedIn, word of mouth),
+     so this fills utm_* cookies from the referrer on the first visit; the Zoho UTM passthrough below sends them into
+     every Zoho form, which maps them to the CRM record and the Slack lead alert. Real UTM tags always win.
+     Kept 90 days in localStorage (Zoho's own cookies last 7). Do not remove: see CLAUDE.md, tracking scripts. -->
+<script>
+(function(){try{
+var K='ms_first_touch',P=['utm_source','utm_medium','utm_campaign','utm_term','utm_content'],q=new URLSearchParams(location.search),now=Date.now(),t=null;
+try{t=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
+if(t&&now-t.at>90*864e5)t=null;
+var tagged=P.some(function(p){return q.get(p)});
+if(tagged){t={at:now};P.forEach(function(p){if(q.get(p))t[p]=q.get(p)});if(!t.utm_content)t.utm_content=location.pathname}
+else if(!t){
+  var r=document.referrer,h='';try{h=r?new URL(r).hostname.replace(/^www\./,''):''}catch(e){}
+  if(h===location.hostname.replace(/^www\./,''))h='';
+  var M=[[/chatgpt|openai/,'chatgpt','ai'],[/perplexity/,'perplexity','ai'],[/claude\.ai/,'claude','ai'],[/gemini\.google/,'gemini','ai'],[/copilot/,'copilot','ai'],
+    [/google\./,'google','organic'],[/bing\.|duckduckgo|yahoo\.|ecosia|brave/,h.split('.')[0],'organic'],
+    [/linkedin|lnkd\.in/,'linkedin','social'],[/facebook|fb\.com|fb\.me/,'facebook','social'],[/instagram/,'instagram','social'],[/reddit/,'reddit','social'],
+    [/youtube|youtu\.be/,'youtube','social'],[/^t\.co$|twitter|x\.com/,'x','social'],[/meetup/,'meetup','event'],[/lu\.ma|luma\.com/,'luma','event'],[/eventbrite/,'eventbrite','event'],
+    [/mail\.|outlook|zoho/,'email','email']];
+  t={at:now,utm_source:'direct',utm_medium:'direct',utm_content:location.pathname};
+  if(h){t.utm_source=h;t.utm_medium='referral';for(var i=0;i<M.length;i++)if(M[i][0].test(h)){t.utm_source=M[i][1];t.utm_medium=M[i][2];break}t.utm_term=r.slice(0,200)}
+  if(q.get('gclid')){t.utm_source='google';t.utm_medium='cpc'}
+}
+if(!t)return;
+localStorage.setItem(K,JSON.stringify(t));
+var exp=new Date(now+90*864e5).toUTCString();
+P.forEach(function(p){if(t[p]&&!q.get(p))document.cookie=p+'='+encodeURIComponent(t[p])+'; expires='+exp+'; path=/; SameSite=Lax'});
+}catch(e){}})();
+</script>
 <!-- Zoho UTM passthrough (modificado: incluye fbclid) -->
 <script type="text/javascript">
 function ZFLead(){}

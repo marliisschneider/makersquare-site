@@ -28,6 +28,7 @@ This site relies on a set of marketing / lead-attribution scripts. They are crit
 
    **Known tradeoff.** Bounced sessions shorter than 3.5s with no interaction go unmeasured. That was accepted deliberately (Ravi, Aug 20 2026) to get blog Core Web Vitals passing. If ad measurement fidelity matters more than CWV for a given campaign, lower the 3500ms or revert — but do it knowingly, and update this section.
 2. **Zoho `zf_gtm` postMessage listener** — pushes form events into `dataLayer` (look for `type == "zf_gtm"`)
+3a. **Lead source first-touch script** (Dec 2026) — comment starts `<!-- Lead source: first touch`, sits right before the Zoho passthrough. Fills `utm_*` cookies from the referrer (google/organic, chatgpt/ai, linkedin/social, meetup/event, direct...) plus landing page in `utm_content`, kept 90 days; Zoho forms carry them into the CRM and the Slack lead alerts. Check: `grep -L ms_first_touch $(git ls-files '*.html')` must be empty.
 3. **Zoho `ZFLead` UTM + `fbclid` passthrough** — header reads `<!-- Zoho UTM passthrough (modificado: incluye fbclid) -->`
 4. ~~**X (Twitter) conversion pixel**~~ — REMOVED Aug 2026 (ads paused; it hurt mobile perf + best-practices with no ads running). The sweep missed `blog/` at the time; the last 8 blog posts were cleaned 2026-08-20, and `grep -rl "twq(" . --include='*.html'` is now empty. Re-add the `twq(.config.,.rcjjn.)` snippet, and its CSP hosts, if X ads resume.
 
