@@ -141,6 +141,18 @@ t=w.setTimeout(load,3500);})(window,document,'script','dataLayer','GTM-MJTW9WQ3'
         } catch(error) {}
     }, false);
 </script>
+<!-- Lead event to GA4 (Dec 2026). When a Zoho form is submitted, sends GA4 event generate_lead (marked as a key event
+     in GA4) with the form name and first-touch source. Uses the gtag command queue, so it works with the Google tag
+     loaded by GTM. Do not remove: see CLAUDE.md, tracking scripts. -->
+<script>
+window.addEventListener('message',function(ev){try{
+if(new URL(ev.origin).host!=='forms.zohopublic.com')return;
+var d=ev.data;if(!d||d.constructor!==Object||d.type!=='zf_gtm'||!d.payload||d.payload.e!=='zf_submitform')return;
+var t={};try{t=JSON.parse(localStorage.getItem('ms_first_touch')||'{}')||{}}catch(e){}
+window.dataLayer=window.dataLayer||[];
+(function(){window.dataLayer.push(arguments)})('event','generate_lead',{form_name:d.payload.n||'unknown',lead_source:t.utm_source||'',lead_medium:t.utm_medium||'',landing_page:t.utm_content||''});
+}catch(e){}},false);
+</script>
 <!-- Lead source: first touch (Dec 2026). Most visits carry no UTM tags (Google, ChatGPT, LinkedIn, word of mouth),
      so this fills utm_* cookies from the referrer on the first visit; the Zoho UTM passthrough below sends them into
      every Zoho form, which maps them to the CRM record and the Slack lead alert. Real UTM tags always win.
