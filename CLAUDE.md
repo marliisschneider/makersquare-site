@@ -253,6 +253,8 @@ Consumer workshops are back on the site: nav + More dropdown restored, /workshop
 
 Pricing: Early bird $1,199 / Regular $1,399. Attendees get $200 off the January 2-week program (code WORKSHOP200). Private team sessions: custom quote only — never publish a price (~$950/person internally, min ~$4,000). **Stripe: all 6 payment links are LIVE (early-bird + regular for Sep, Oct, and Nov) — created Jul 31, 2026. workshop-register.html auto-switches EB→regular by date for all three. The "Reserve a seat" buttons on /workshops link **directly to /workshop-register** (Stripe) — changed Sep 18 2026 because the Zoho form's after-submit redirect was broken and trapping mobile users. Restore the lead-capture form only after that redirect is fixed Zoho-side.** Still true: no workshops on the enrollment page.
 
+**Current dates (Dec 10, 2026; overrides the table above):** Medtech, Feb 11-12, 2027, Bay Area, and Ship Your First AI App, Feb 26-28, 2027, Austin. Both $1,500 flat, no early bird. Stripe links are on workshop-register.html and redirect to /thank-you?ws=medtech or ?ws=feb. Put data-ends="<ISO date>" on any dated promo; js/ms-workshops.js hides it once past.
+
 ### Corporate training (priority product)
 B2B is a primary motion. "For Teams" in main nav → `/corporate`: (1) private 3-day team workshop (entry offer, custom quote), (2) custom company program (core offer), (3) individual seats ($3,999). Never publish private-session pricing.
 

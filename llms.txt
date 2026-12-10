@@ -58,21 +58,18 @@ A 4-week part-time format (Fridays plus weekends) is planned as a separate track
 - [Case Study (Cameron Dowd — sales AE built an AI prospecting tool)](https://www.makersquare.ai/case-study-cameron-dowd)
 - [Case Study (Ted Kilgore — job seeker built an AI company-matcher)](https://www.makersquare.ai/case-study-ted-kilgore)
 
-## 2026 Cohort Calendar (2-Week Intensive)
+## Cohort Calendar (2-Week Intensive)
 
 - Cohort 1: July 6 to July 17, 2026 — completed. Graduates: see testimonials on the site.
 - Cohort 2: August 3 to August 14, 2026 (Demo Day Fri August 14 evening) — enrollment closed July 27.
 - Cohort 3: January 11 to January 22, 2027 (Demo Day Fri January 22 evening) — small cohort. Enrolling now. Start the year building.
 
-No 2-week cohorts run in fall 2026 — September through November is workshop season (3-day intensives) plus private team training.
+## Upcoming Workshops (2027)
 
-## Fall 2026 Workshops (3-Day Intensives)
+MakerSquare's next workshops are in February 2027, taught by co-founder Ravi Parikh (also CEO and founder of RoverPass, an Austin campground platform). No coding required. Both cost $1,500 per person. Register and pay at https://www.makersquare.ai/workshop-register
 
-MakerSquare runs weekend AI workshops in Austin, TX (3 days, Friday to Sunday, 9am-4pm), led by MakerSquare co-founder Ravi Parikh (also CEO and founder of RoverPass, an Austin campground platform running a live AI ops command center on this same stack). No time off work needed. No coding required. Pricing: $1,199 early bird / $1,399 regular. Workshop attendees get $200 off the January 2-week program.
-
-One standard workshop, "Ship Your First AI App", run on repeating weekends. Same curriculum every date. It teaches the ten boxes every software product fills: Friday you ship a live URL, Saturday you add a real database, logins and a test payment, Sunday you add agents and automations that run your recurring work. Tools: Claude Code, Supabase, Vercel, GitHub, Clerk, Stripe, MCP, Composio.
-
-- Ship Your First AI App: November 20-22, 2026 (early bird $1,199 reopened through Saturday, November 7; then $1,399) — the last workshop of 2026
+- 2-Day AI Workshop for Medtech: Thursday and Friday, February 11-12, 2027, in the Bay Area (venue to be announced), 9am-3pm. For people who work in medical technology.
+- 3-Day AI Workshop, "Ship Your First AI App": Friday to Sunday, February 26-28, 2027, in downtown Austin (Capital Factory, 701 Brazos St), 9am-4pm. 8 seats. Friday you put an app online, Saturday you add a database, logins and a test payment, Sunday you connect it to your own tools and set up an agent to support you. Tools: Claude Code, Supabase, Vercel, GitHub, Clerk, Stripe, MCP, Composio.
 
 Workshops page: https://www.makersquare.ai/workshops
 
@@ -123,7 +120,7 @@ Ravi Parikh — Co-founder, MakerSquare. Austin-based serial entrepreneur; co-fo
 - [Tuition](https://www.makersquare.ai/pricing)
 - [Comparison](https://www.makersquare.ai/comparison)
 - [Corporate Training](https://www.makersquare.ai/corporate)
-- [Workshops (fall 2026 lineup)](https://www.makersquare.ai/workshops)
+- [Workshops (February 2027)](https://www.makersquare.ai/workshops)
 - [Student Projects (what Cohorts 1 and 2 built)](https://www.makersquare.ai/student-projects)
 - [Case Study (RoverPass AI ops command center)](https://www.makersquare.ai/case-study-roverpass)
 - [Case Study (Cameron Dowd — sales AE built an AI prospecting tool)](https://www.makersquare.ai/case-study-cameron-dowd)

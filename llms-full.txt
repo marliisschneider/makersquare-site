@@ -19,11 +19,11 @@ Contact: hello@makersquare.ai · https://www.makersquare.ai/
 
 > In-person AI builder program in Austin, TX for operators, founders, and professionals. Build real AI products in 2 weeks. No coding required.
 
-Fall workshop enrolling · Next: Nov 20–22 · Austin, TX
+Now enrolling: January and February 2027
 
 ## You already know your industry. Now learn to build with AI.
 
-Austin’s school of applied AI. Send your team for private training, take a 3-day workshop this fall, or go deep in the January 2-week cohort. Either way, you actually build — real Claude agents, live websites, automated workflows. No coding background required.
+Austin’s school of applied AI. Send your team for private training, take a weekend workshop in February, or join the 2-week program in January. Either way, you actually build — real Claude agents, live websites, automated workflows. No coding background required.
 
 Schedule An Intro Call
 
@@ -31,7 +31,7 @@ No coding test · No interview · Confirmed in 24 hrs
 
 [See the full 2-week curriculum →](/curriculum)
 
-3-day workshop: Nov 20–22 — $1,199 early bird through Nov 7 [See the details →](/workshops)
+3-day workshop: Feb 26–28 · $1,500 [See the details →](/workshops)
 
 Cohort 3 starts Jan 11 · Enrollment closes January 4 [See all dates →](/enroll)
 
@@ -59,17 +59,13 @@ Location
 
 Site · agent · workflow
 
-3-Day Workshops · Fall 2026
+Upcoming classes
 
-### Can’t do two weeks? Give it a weekend.
+### Two weeks, two days, or a weekend.
 
-Nov 20–22 · $1,199 · Austin
-
-[Next up · Nov 20–22 Ship Your First AI App Ten boxes, one weekend — a live app with a database, logins and payments. The last workshop of the year. Early bird $1,199 through Sat, Nov 7 · Nov 20–22 →](/workshops)
-
-Want the full transformation? The 2-week program returns Jan 11. Workshop attendees get $200 off.
-
-[The 2-Week Program →](/immersive)
+[Jan 11–22 · Austin 2-Week Program Build two or three things for your own work, and show them at Demo Day. $3,999 · Enroll →](/enroll)
+[Feb 11–12 · Bay Area 2-Day Workshop for Medtech A Thursday and Friday for people who work in medical technology. $1,500 · Secure your spot →](/workshop-register#medtech)
+[Feb 26–28 · Austin 3-Day Weekend Workshop Bring a task that eats your week. Leave Sunday with a working app or agent for it. $1,500 · See the weekend →](/workshops)
 
 For companies
 
@@ -244,7 +240,7 @@ What we offer
 ### Pick how you want to build with AI.
 
 [#### The Immersive Program Our flagship. Two weeks in-person in Austin — you build a live website, an AI agent, and an automated workflow for your own work. No coding background. $3,999 · next cohort Jan 11. Explore the program →](/immersive)
-[#### Weekend Workshop Can’t do two weeks? Build a real, live app in a 3-day weekend — a database, logins, payments and automations included. In person in Austin. $1,199 · next Nov 20–22. See the workshops →](/workshops)
+[#### Weekend Workshop Can’t do two weeks? Build a real, live app in a 3-day weekend — a database, logins, payments and automations included. In person in Austin. $1,500 · next Feb 26–28. See the workshops →](/workshops)
 [#### Corporate / Team Training Send your team to the cohort, book a private team workshop, or run a full custom program on-site anywhere in Texas — built around your real business. Talk to us. Train your team →](/corporate)
 [#### Events Free demo nights and meetups in Austin — see what people build, meet the community, no commitment. Drinks & AI, and more. See what's on →](/events)
 
@@ -1143,397 +1139,143 @@ From Cohort 1
 
 <!-- https://www.makersquare.ai/workshops -->
 
-# Ship Your First AI App — 3-Day AI Workshop in Austin, TX
+# 3-Day AI Workshop in Austin, Feb 26–28 | MakerSquare
 
-> A 3-day AI workshop in Austin, TX. Build a real app — live URL, database, logins, payments — in one weekend. No coding required. $1,399 ($1,199 early bird through Nov 7).
-
-AI Workshops in Austin, TX · In-Person · 3 Days
-
-## While you’re waiting to “figure out AI,” your competitors already have it running.
-
-One weekend — Friday to Sunday. No time off work, no boss to ask. This workshop doesn’t teach you *about* AI. You sit down with your actual data, your actual tools, and your actual problem — and you build something that’s running before you leave the room.
-
-NEXT UP
-
-Nov 20 – 22, 2026
+> Build a working AI app or agent for your business in one weekend. In person in Austin, Feb 26–28, 2027. Eight seats, no coding needed. $1,500.
 
 Ship Your First AI App
 
-Early bird $1,199 — reopened through Sat, Nov 7
+## 3-Day AI Workshop in Austin, Feb 26–28
 
-[Reserve a seat](/workshop-register)
-Private team training
+For founders, owners and team leads who can’t take two weeks off. Bring a task that eats your week, and leave Sunday with a working AI app or agent for it. You don’t need to know how to code.
 
-You deploy this on Day 1
+**Fri–Sun**9am–4pm
 
-**3 days** — in-person, Austin TX
+**8 seats**Downtown Austin
 
-**No coding** required
+**$1,500**per person
 
-You build with **your real data**
+Schedule An Intro Call [Secure Your Spot](/workshop-register#feb)
 
-Leave with something **already running**
+![Business owners building AI agents on laptops around a table at MakerSquare in Austin](images/events/small-business-agents-2026-11-30.webp) Business owners at our November 30 AI night
 
-The cost of waiting
+### What our November students said. Five stars from all three.
 
-### Every week without AI is a week your competitors are pulling ahead.
+> “I went from using AI just to look things up to having it actually do the work… Being able to try ideas, iterate, and refine them on my own—without having to pay outside people every time I wanted to make a change—has been a real shift.”
 
-This isn’t a “learn at your own pace” situation. The gap between teams that use AI and teams that don’t is compounding right now. Not in 2 years. Now.
+> “This was the best money I have spent on a training or course, without question. I was using AI for search, editing documents, and restaurant recommendations… I also built a working marketplace website that matches AI experts with people earlier in their AI journey.”
 
-What most teams are doing right now
+> “Every day I walked away feeling like I had learned something new that I couldn’t wait to put into practice… Three days incredibly well spent.”
 
-✕
-Chatting with AI, building nothing
+[Read the full reviews on Course Report](https://www.coursereport.com/schools/makersquare-school-of-applied-ai)
 
-ChatGPT open in a tab. Copy, paste, repeat. Nothing runs without you.
+What people build
 
-✕
-The same task, every single week
+### Start with your own work. Here’s what others made.
 
-Reports assembled by hand. Documents typed into systems. Inbox triaged manually.
+#### A marketplace website
 
-✕
-Ideas waiting on a developer
+Nicole Osmer, founder
 
-The app you’d build, the tool your business needs — parked until you find (and pay) technical help.
+Matches AI experts with people who are newer to AI. Built in the November weekend workshop.
 
-✕
-Paying for tools that don’t stick
+#### A sales prospecting agent
 
-Courses watched, subscriptions running — and Monday looks exactly like it did.
+Cameron Dowd
 
-What workshop attendees walk out with
+Finds prospects and gathers their emails and phone numbers. Built in the 2-week program.
 
-✓
-A working AI agent — yours
+#### An outcome reporting tool
 
-Built on your real data, deployed on a schedule. Still running next month. (September)
+Chris Cox, Director of Technology and Impact
 
-✓
-The recurring work, automated
+Boosted outcome reporting by up to 80% in key program areas. Built in the 2-week program.
 
-Reports that assemble themselves, documents extracted, inbox triaged — on your real accounts. (October)
+Your weekend
 
-✓
-A live app with a real database
+### Three days, one working build.
 
-From idea to deployed — no developer hired. (November)
+**Fri** Feb 26
 
-✓
-The skill to keep building
+#### Get it online
 
-You built it yourself, so you can fix it, change it, and build the next one.
+You build the first version of your app and put it on a live web address before you go home.
 
-Next up · Enrolling now
+**Sat** Feb 27
 
-### Ship Your First AI App.
+#### Make it usable
 
-One weekend — Nov 20–22, Fri to Sun in Austin. Walk out Sunday with a real app live on a real URL — database, logins and payments included. No time off work, no boss to ask.
+You add a database, logins and a test payment, then try to break it to check that one user can’t see another’s data.
 
-—
+**Sun** Feb 28
 
-Days
+#### Put it to work
 
-—
+You connect it to your email, Slack, spreadsheets or CRM, set up an agent to support you on a weekly task, and demo it to the room.
 
-Hours
+You’ll use Claude Code, GitHub, Vercel, Supabase, Clerk, Stripe and Composio.
 
-—
+![Ravi Parikh, co-founder of MakerSquare](ravi-parikh.jpg)
 
-Mins
+### Your teacher runs his companies on this.
 
-⏱ until the $1,199 early bird ends (Sat, Nov 7)
+Ravi Parikh co-founded the original MakerSquare, which trained thousands of developers before Hack Reactor acquired it. Today he runs RoverPass (campground software) and Parikh Financial (fractional CFO and bookkeeping), and uses these same tools at both.
 
-$1,199
+[See what he built at RoverPass](/case-study-roverpass) · [Ravi on LinkedIn](https://www.linkedin.com/in/raviparikh1/)
 
-Reopened through Sat, Nov 7, then $1,399
+Upcoming dates
 
-✓ Your app live on a real URL, with a real database behind it
+### Three ways to start in early 2027.
 
-✓ Built on your real data and tools, not toy examples
+#### 2-week program
 
-✓ 1:1 instructor time · small group
+January 11–22, Austin
 
-✓ Fully refundable up to 14 days out
+**$3,999** Monday to Friday, 9am–3pm. Build two or three things, with more time on each.
 
-✓ $200 off the January 2-week program
+[Enroll](/enroll) · [See the program](/immersive)
 
-[Reserve your seat →](/workshop-register)
-Capital Factory · 701 Brazos St, downtown Austin
+#### Medtech workshop
 
-The workshop
+February 11–12, Bay Area
 
-### One weekend. You leave with it live.
+**$1,500** Two days, Thursday and Friday, for people who work in medical technology.
 
-Hands-on, small group, led by MakerSquare co-founder Ravi Parikh. The weekend ends with a working system built on your own work — demoed live on Day 3.
+[Secure Your Spot](/workshop-register#medtech)
 
-Nov 20–22, 2026 · Next up
+#### 3-day weekend workshop
 
-Ship Your First AI App
+February 26–28, Austin
 
-Fri–Sun · 9am–4pm · Austin TX
+**$1,500** Friday to Sunday. Build one thing for your own work. Best if you run a business and can’t step away.
 
-Every software product fills the same ten boxes. Three days learning all ten and using them — Friday you ship a live URL, Saturday it gets a database, logins and a real payment, Sunday you give it hands: agents and automations that run your recurring work without you. You leave with an app on a real domain and a map you can place any new tool into. Last workshop before the January cohort — attendees get $200 off the 2-week program.
+[Secure Your Spot](/workshop-register#feb)
 
-Claude Code Supabase Vercel GitHub Clerk Stripe MCP Composio
+Training three or more people? [See private team workshops](/corporate).
 
-- Day 1 — your app live on a real URL
+### Questions people ask before they enroll.
 
-- Day 2 — a real database, logins and a test payment, with the rules that keep your data yours
+Which AI workshop in Austin ends with a working app? MakerSquare’s does. Ship Your First AI App runs Friday to Sunday, February 26–28, 2027, downtown at Capital Factory. You put your app online on Friday, add a database and logins on Saturday, and connect it to your own tools on Sunday.
 
-- Day 3 — agents and automations doing your recurring work, on your real accounts
+Do I need to know how to code? No. If you can use a spreadsheet, you can do this. You describe what you want in plain English, Claude Code writes it, and we teach you how to check its work.
 
-- The ten boxes: a map that still works when every tool name changes
+What should I bring? A laptop and one task that eats your week, plus the data it runs on. We send a guided setup the week before (about 90 minutes), so you can start building on Friday morning.
 
-Early bird · through Sat, Nov 7
+Can I come with my business partner or spouse? Yes, and it helps to have someone to bounce ideas off when you get home. Each person needs their own seat.
 
-$1,199
+Can I send someone from my team, or a few people? Yes. Your company can pay by invoice or PO (email hello@makersquare.ai). For a whole team, we also run private workshops built around your tools.
 
-$1,399 from Sun, Nov 8
+Should I do the weekend or the 2-week program? Pick the weekend if you can’t step away from work and want one working build. Pick the 2-week program ($3,999) if you want time to build two or three. If you’re unsure, book a call and we’ll tell you which one fits.
 
-[Reserve](/workshop-register)
+What is the refund policy? Full refund up to 14 days before the workshop starts. 50% up to 48 hours before. No refund once it begins.
 
-Inside the workshop
+Flying in? [See where to stay near class](/housing).
 
-### One curriculum, every date. Here is exactly what your three days look like.
+### What would you build? Tell us in a 15-minute call.
 
-Every product you have ever used fills the same ten boxes. Over three days you learn all ten and use them on something of your own.
+We’ll tell you if you can build it in a weekend. If it’s not a fit, we’ll say so.
 
-01
-
-Day 1 — From nothing to live
-
-- ✓ The ten boxes: the map of what every software product is made of — so every new tool you meet after this has a place to go
-
-- ✓ Claude Code in the terminal, reading and running your project — before lunch, even if you have never opened a terminal
-
-- ✓ The loop that does the work: it runs the code, reads the error, fixes it, repeats. You describe the outcome
-
-- ✓ Your CLAUDE.md — write your rules once and stop repeating yourself every session
-
-- ✓ Your app deployed to a live URL before you leave
-
-02
-
-Day 2 — Make it a real product
-
-- ✓ A real database behind it — live forms writing real rows, with the safety rules that keep your data yours
-
-- ✓ Logins you did not have to build: real sign-up, real accounts, real password resets
-
-- ✓ Take a test payment end to end — and see exactly what changes when you go live
-
-- ✓ Reviewing work you cannot read: what changed, does it still run, make it prove it
-
-- ✓ Break your own app on purpose — two accounts, and try to reach the other one’s data
-
-03
-
-Day 3 — Make it run without you
-
-- ✓ Give the agent hands: MCP and Composio wiring it into Gmail, Slack, your sheets and your CRM
-
-- ✓ Give it eyes: live search and real company data, so it stops making things up
-
-- ✓ Build one automation that does a real job unattended, on your real accounts
-
-- ✓ Keys and secrets — and the honest limits of asking an AI to check your security
-
-- ✓ What it costs to run, what to do when it breaks — then demo it live to the room
-
-Where you’ll build
-
-Capital Factory · Station Austin
-
-701 Brazos St, Downtown Austin — the center of Austin’s startup world, the same building where our Demo Days run. Doors 8:30am, we start at 9 sharp. Parking garages and street parking nearby.
-
-What to bring
-
-Your laptop and a real problem
-
-A painful, repeating task from your actual work — and the real data it runs on. That’s what you build on from Day 1. No coding background needed: you’ll be working in the terminal before lunch, even if you’ve never opened one. The week before, we send a ~90-minute guided setup — you arrive connected, so Day 1 is all building.
-
-✓ 1:1 instructor time
-✓ Guided setup before Day 1
-✓ Materials + your runbook
-✓ Alumni Slack + $200 off January
-
-> “Just getting over the barrier of using Claude Code through a terminal was worth the time and expense.”
-
-![Ted Kilgore](images/cohort1/avatar-ted.jpg?v=3)
-**Ted Kilgore** · Cohort 1, on LinkedIn
-
-> “The most valuable part was building the base — then taking that base to build the agent.”
-
-![Cameron Dowd](images/cohort1/avatar-cameron.jpg?v=3)
-**Cameron Dowd** · built his agent at MakerSquare, Cohort 1
-
-> “All the cutting-edge tools I had no idea existed — it completely upped my game in using AI in a serious way.”
-
-![Jennifer Francis](images/cohort2/avatar-jennifer.jpg?v=1)
-**Jennifer Francis** · Cohort 2 graduate
-
-Who’s teaching it
-
-### Taught by Ravi Parikh.
-
-![Ravi Parikh, co-founder of MakerSquare and CEO of RoverPass](ravi-parikh.jpg)
-[Ravi on LinkedIn →](https://www.linkedin.com/in/raviparikh1/)
-
-Ravi Parikh
-
-Co-founder, MakerSquare · CEO & Founder, RoverPass · Founder, Parikh Financial
-
-Ravi co-founded the original MakerSquare, which trained thousands of developers before Hack Reactor acquired it. Today he runs **RoverPass**, an Austin campground platform that operates a [live AI ops command center](/case-study-roverpass) on the same stack you’ll use in this room. He also runs **Parikh Financial**, a fractional CFO and bookkeeping firm, on the same automations.
-
-He isn’t a trainer who read about this. He builds with Claude Code, Supabase, Vercel and MCP every working day — and the ten boxes you’ll learn are the ones he uses to ship.
-
-Built & sold a bootcamp
-Operating founder, not a trainer
-Austin, TX
-
-Why this works
-
-### You’ve tried tutorials. This is different.
-
-The reason people finish AI courses and still can’t build anything: they learned on fake data with fake problems. We don’t do that.
-
-01
-
-Your data. Your problem. Not a demo.
-
-You don’t build on a sample dataset. You bring a real repeating task from your own work and build on your actual data, your actual tools, your actual problem. Which means when you leave, it’s already useful.
-
-02
-
-Real instructor. Real unblocking.
-
-When you get stuck — and you will — Ravi unblocks you in real time. Not a forum post. Not a YouTube comment. Someone in the room who knows exactly what’s wrong and fixes it with you.
-
-03
-
-You leave with something running.
-
-Every workshop ends with a live demo of what you built. Not a plan. Not notes. Something that runs. Plus 30 days of Slack access to the instructor if you hit a wall after you’re back at work.
-
-Let’s talk about $1,199
-
-#### An AI consultant charges $250–$400 an hour. Three days of their time: $15,000.
-
-And at the end, you’d have a report explaining what’s possible. Not a working system. Not the skills to maintain it. A PDF.
-
-For $1,199, you sit in a room for 3 days and actually build the thing. With your data. With a real instructor. You leave knowing how to do it yourself — and that skill compounds every day after.
-
-[Reserve a seat — $1,199](/workshop-register)
-Invoice available on request
-
-Pricing
-
-### Earlier is cheaper. Same seats, same instructor.
-
-Price is based on when you register, not who you are. No negotiating. We reopened the early bird for Agent Night (Nov 5) through Saturday, Nov 7. Sunday it goes to $1,399, and it won’t be extended again.
-
-#### Workshop Seats
-
-Open to individuals and companies. Buy multiple seats at the same tier — no special process needed.
-
-Early Bird
-
-Reopened through Sat, Nov 7
-
-$1,199 per person
-
-Regular
-
-From Sun, Nov 8
-
-$1,399 per person
-
-Invoice available on request. Email [hello@makersquare.ai](mailto:hello@makersquare.ai) for PO-based payment.
-
-#### Private Team Session
-
-Your team only. Your dates. Content adapted to your tools and use cases.
-
-Custom quote
-
-Based on team size and topic
-
-Proposal in 24hrs invoice + PO friendly
-
-What’s included
-
-Same 3-day curriculum · adapted for your context · you choose the dates
-
-Email [hello@makersquare.ai](mailto:hello@makersquare.ai) — proposal within 24 hours.
-
-Private team training
-
-#### Want to train your whole team?
-
-The same 3-day curriculum, built around your team’s tools, industry and specific use cases. You pick the dates. We bring the instructor and the curriculum to you — in Austin or on-site.
-
-Team size
-
-3–15 people
-
-Duration
-
-3 days
-
-Location
-
-Austin TX or on-site
-
-Scheduling
-
-You pick the dates
-
-Custom quote based on team size
-
-Proposal within 24 hours
-
-[Get a proposal](/corporate)
-[See all corporate training options →](/corporate)
-
-FAQ
-
-### Questions people ask before booking.
-
-Why should I do this now and not wait? Because the gap between people who can use AI and people who can’t is widening every month — not every year. The ops manager or founder who learns this this fall has a head start on everyone who waits until next year. Ship Your First AI App runs Nov 20–22 — the last workshop of the year, and the group is deliberately small. Once the seats go, the next date is in the new year.
-
-Which AI workshops are running in Austin in fall 2026? One workshop, **Ship Your First AI App**, one more weekend in downtown Austin this fall (Capital Factory / Station Austin, 701 Brazos St): **Nov 20–22**. Fri–Sun, 9am–4pm. Early bird $1,199 reopened through Sat, Nov 7; regular $1,399.
-
-Do I need a technical background? No. If you can use a spreadsheet, you can build in these workshops. These aren’t for engineers — they’re for people who know their domain and want AI working for them in it.
-
-How is this different from online courses or YouTube? You’re building with your actual data, your actual tools, your actual problem — not a made-up exercise. And when you get stuck, a real instructor unblocks you in real time. Online courses have a 95% dropout rate because there’s no consequence for skipping and no one there when it breaks. We fix both of those things.
-
-How is this different from the MakerSquare 2-week program? The 2-week program is a deep immersive — you build 3 full AI products, go from zero to shipping real software, and present on Demo Day. Workshops are focused skill sprints: 3 days, one problem, something running when you leave. Many workshop attendees go on to enroll in the full program. Workshop alumni get $200 off with code WORKSHOP200.
-
-What if I can’t commit to 3 full days? Each day builds on the last — missing one means missing foundational work. If 3 consecutive days is a stretch, the private team format lets you break it into a custom schedule. But honestly: if you can’t find 3 days to invest in your own skills, that’s part of the problem we’re solving. AI gives you those hours back.
-
-Can my company pay by invoice? Yes. Email [hello@makersquare.ai](mailto:hello@makersquare.ai) and we’ll send a proposal and invoice within 24 hours. PO-based payment is supported.
-
-What’s the refund policy? Full refund up to 14 days before the workshop start date. 50% refund up to 48 hours before. No refund after the workshop begins.
-
-Is this a vibe coding bootcamp? Yes, in the sense people usually mean it — you describe what you want and an AI writes the code. The difference from most vibe coding you have seen is that you leave with the app actually deployed at a real URL, on a real database, using the tools engineers use: Claude Code, Supabase and Vercel. Three days, no coding background required. It is a workshop rather than a bootcamp: 3 days, not weeks. If you want the longer version, that is the [2-week program](/immersive).
-
-Want to go deeper?
-
-The **2-week MakerSquare program** is the full build — 3 complete AI products, shipped and presented at a public Demo Day in Austin. Workshop alumni get **$200 off** with code **WORKSHOP200**.
-
-[See the 2-week program](/curriculum)
-
-Early bird reopened through Sat, Nov 7
-
-### Ship Your First AI App — Nov 20–22. Three days. You leave with it live.
-
-Small cohort, early bird $1,199 through Saturday, Nov 7, then $1,399. 3 days in Austin — you leave with a real app on a real domain, and the map to build the next one.
-
-[Reserve my seat — $1,199](/workshop-register)
-[Have a question? Email us](mailto:hello@makersquare.ai)
-
-Fri–Sun · 9am–4pm · Austin TX · No coding required
+Schedule An Intro Call
 
 ---
 
@@ -4429,7 +4171,7 @@ The weekend workshop and the 2-week immersive are in person in Austin. 1:1 train
 
 #### What does it cost?
 
-The 2-week immersive is $3,999 and the weekend workshop is $1,399. Team and 1:1 training are quoted after the intro call.
+The 2-week immersive is $3,999 and the weekend workshop is $1,500. Team and 1:1 training are quoted after the intro call.
 
 ### Tell us about your clients.
 
@@ -4455,7 +4197,7 @@ Next cohort: January 11, 2027
 In person · Downtown Austin
 No coding background needed
 
-[For professionals The 2-week intensive Mon–Fri, 9am–3pm. Build everything you build on your own work, present at Demo Day. Shorter on time? 3-day workshops run Sep–Nov →](/immersive)
+[For professionals The 2-week intensive Mon–Fri, 9am–3pm. Build everything you build on your own work, present at Demo Day. Shorter on time? Next 3-day workshop: Feb 26–28 →](/immersive)
 
 See the program →
 
@@ -4657,7 +4399,7 @@ The weekend workshop and the 2-week immersive are in person in Austin. 1:1 train
 
 #### What does it cost?
 
-The 2-week immersive is $3,999 and the weekend workshop is $1,399. Team and 1:1 training are quoted after the intro call.
+The 2-week immersive is $3,999 and the weekend workshop is $1,500. Team and 1:1 training are quoted after the intro call.
 
 ### Tell us about your job.
 
@@ -5106,7 +4848,7 @@ The weekend workshop and the 2-week immersive are in person in Austin. 1:1 train
 
 #### What does it cost?
 
-The 2-week immersive is $3,999 and the weekend workshop is $1,399. Team and 1:1 training are quoted after the intro call.
+The 2-week immersive is $3,999 and the weekend workshop is $1,500. Team and 1:1 training are quoted after the intro call.
 
 ### Tell us about your shop.
 
@@ -5367,7 +5109,7 @@ Yes. Private team training is for groups of 3 to 15 and runs at your office, bui
 
 #### What does it cost?
 
-The 2-week immersive is $3,999 and the weekend workshop is $1,399. Team and 1:1 training are quoted after the intro call.
+The 2-week immersive is $3,999 and the weekend workshop is $1,500. Team and 1:1 training are quoted after the intro call.
 
 ### Tell us about the roles you fill.
 
@@ -5611,7 +5353,7 @@ For tonight's attendees only
 
 For tonight’s attendees — use code **DEMO150** at checkout.
 
-[Next up · Nov 20–22 Ship Your First AI App 3-day weekend workshop $150 off with DEMO150 Reserve a seat →](/workshop-register)
+[Feb 26–28 Ship Your First AI App 3-day weekend workshop $150 off with DEMO150 Reserve a seat →](/workshop-register#feb)
 [Jan 11–22 The 2-Week Program Our flagship immersive $3,999 $3,849 Enroll now →](/enroll)
 
 Your promo code
@@ -5636,9 +5378,9 @@ Coming up — weekend workshops
 
 ### Can’t do two weeks? Build it in a weekend.
 
-Three days, in person in Austin — walk out Sunday with a real app running on your own work. No coding background needed. The last workshop of the year.
+Three days, in person in Austin — walk out Sunday with a real app running on your own work. No coding background needed.
 
-[Next up · Nov 20–22 Ship Your First AI App Ten boxes, one weekend — a live app with a database, logins and payments, on your own work. $150 off with DEMO150](/workshop-register)
+[Feb 26–28 Ship Your First AI App Ten boxes, one weekend — a live app with a database, logins and payments, on your own work. $150 off with DEMO150](/workshop-register#feb)
 
 [Full workshop lineup & curriculum →](/workshops)
 
@@ -5690,7 +5432,7 @@ DEMO150
 
 Click to copy
 
-[Reserve a weekend workshop — $150 off](/workshop-register)
+[Reserve a weekend workshop — $150 off](/workshop-register#feb)
 [Enroll in the 2-week — $3,849](/enroll)
 
 $150 off with code DEMO150 at checkout
@@ -5769,9 +5511,33 @@ Free AI demo nights, builder happy hours, and Demo Days — open to the Austin c
 ![MakerSquare demo night audience at Celis Brewery, Austin](images/events/demo-night-0985.jpg)
 June demo night at Celis Brewery — live demos, full room
 
-No public events on the calendar right now — [follow us on Meetup](https://www.meetup.com/makersquare-ai/) to hear about the next demo night first.
+Upcoming · Free![MakerSquare students watching a demo at Capital Factory in Austin](images/cohort1/c1-1050.webp)
+
+Thu, Dec 17, 2026 · 6:00–8:00 PM
+
+### AI for Sales: Build a Prospect Research Agent (No Coding)
+
+Bring a few accounts you’re working. You’ll leave with an agent that turns a company name into a short brief for your next call.
+
+📍 Capital Factory · 701 Brazos St, Austin, TX
+
+[RSVP on Meetup →](https://www.meetup.com/makersquare-ai/events/317336096/)
+
+Looking for a class? [See January and February dates](/workshops#pricing).
 
 ### Past events
+
+Past · Free![Small business owners building AI agents on laptops around a conference table at MakerSquare](images/events/small-business-agents-2026-11-30.webp)
+
+Mon, Nov 30, 2026 · 6:00–8:00 PM
+
+### AI for Small Business Owners: Build Your First AI Agent (No Coding)
+
+A hands-on night for owners, founders and managers. Everyone brought one task they do every week. We walked through agents our students built, like a construction project tracker and a nonprofit intake system, then each person built their own with Claude Code by describing it in plain English.
+
+📍 Capital Factory · 701 Brazos St, Austin, TX
+
+[See the event on Meetup →](https://www.meetup.com/makersquare-ai/events/317335572/)
 
 Past · Free![Attendees building AI agents on laptops at MakerSquare](images/events/claude-code-101-2026-11-05.webp)
 
@@ -8764,7 +8530,7 @@ Frequently asked questions
 
 How much does AI training cost for a small business in Austin?
 
-In-person, hands-on AI training programs in Austin typically run from $1,199 for a 3-day workshop to around $4,000 per person for a 2-week intensive that produces deployed, working AI products. One-day seminars are cheaper (often free or under $200) but rarely build lasting capability on their own.
+In-person, hands-on AI training programs in Austin typically run from $1,500 for a 3-day workshop to around $4,000 per person for a 2-week intensive that produces deployed, working AI products. One-day seminars are cheaper (often free or under $200) but rarely build lasting capability on their own.
 
 Is there in-person AI training available in Austin, Texas?
 

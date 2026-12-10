@@ -160,11 +160,11 @@ body {
 
 .cards {
   display: grid;
-  grid-template-columns: minmax(0, 320px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   justify-content: center;
   gap: 16px;
   width: 100%;
-  max-width: 680px;
+  max-width: 1040px;
 }
 
 .card {
@@ -239,6 +239,8 @@ body {
   margin-top: auto;
 }
 
+.card:target { border-color: #81AAFB; }
+
 .card-btn:hover { background: #3532bf; }
 
 .footer-note {
@@ -270,31 +272,46 @@ body {
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<a class="logo" href="https://www.makersquare.ai"><img src="logo-light.webp" alt="MakerSquare" style="height:32px;width:auto;" width="348" height="90"></a>
+<a class="logo" href="https://www.makersquare.ai"><img src="logo-dark.webp" alt="MakerSquare" style="height:32px;width:auto;" width="348" height="90"></a>
 
 <div class="header">
-  <h1>One more step.</h1>
-  <p>Complete your registration below.</p>
+  <h1>Pick your date.</h1>
+  <p>Pay securely through Stripe and your seat is saved.</p>
 </div>
 
 <div class="cards">
-
-  <div class="card">
-    <div class="card-eyebrow">Feb 26–28, 2027 &middot; Austin TX</div>
-    <div class="card-title">Ship Your First AI App</div>
+  <div class="card" id="january" data-ends="2027-01-05T00:00:00-06:00">
+    <div class="card-eyebrow">Jan 11–22, 2027 &middot; Austin</div>
+    <div class="card-title">2-Week AI Program</div>
     <div class="card-divider"></div>
-    <div class="card-price">$1,399</div>
-    <div class="card-tier">8 seats</div>
-    <a class="card-btn" href="mailto:hello@makersquare.ai?subject=Hold%20my%20seat%20(Feb%2026-28%20workshop)">Email us to hold your seat &rarr;</a>
+    <div class="card-price">$3,999</div>
+    <div class="card-tier">Mon–Fri, 9am–3pm. Short form, then payment.</div>
+    <a class="card-btn" href="/enroll">Enroll &rarr;</a>
   </div>
-
+  <div class="card" id="medtech" data-ends="2027-02-11T00:00:00-06:00">
+    <div class="card-eyebrow">Feb 11–12, 2027 &middot; Bay Area</div>
+    <div class="card-title">2-Day AI Workshop for Medtech</div>
+    <div class="card-divider"></div>
+    <div class="card-price">$1,500</div>
+    <div class="card-tier">Thu–Fri, 9am–3pm. Venue to be announced.</div>
+    <a class="card-btn" href="https://buy.stripe.com/6oU4gygRt2Ah0SF1pT6wE0e">Register and pay &rarr;</a>
+  </div>
+  <div class="card" id="feb" data-ends="2027-02-26T00:00:00-06:00">
+    <div class="card-eyebrow">Feb 26–28, 2027 &middot; Austin</div>
+    <div class="card-title">3-Day AI Workshop: Ship Your First AI App</div>
+    <div class="card-divider"></div>
+    <div class="card-price">$1,500</div>
+    <div class="card-tier">Fri–Sun, 9am–4pm. 8 seats.</div>
+    <a class="card-btn" href="https://buy.stripe.com/4gMfZg30DeiZ30Nc4x6wE0f">Register and pay &rarr;</a>
+  </div>
 </div>
 
 <p class="footer-note">
   Have a discount code? Enter it on the next page, at checkout. &nbsp;&middot;&nbsp; Questions? <a href="mailto:hello@makersquare.ai">hello@makersquare.ai</a>
 </p>
 
-<!-- Feb 26-28 Stripe link goes on the card button above once created. -->
+<script src="/js/ms-workshops.js?v=3" defer></script>
+<!-- Each Stripe link redirects to /thank-you?ws=<medtech|feb>; keys live in thank-you.html. -->
 <script type="text/javascript" src="https://forms.zoho.com/js/zf_gclid.js" defer></script>
 </body>
 </html>
