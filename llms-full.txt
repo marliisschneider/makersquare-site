@@ -120,7 +120,7 @@ Upcoming classes
 
 ### Two weeks, two days, or a weekend.
 
-[Jan 11–22 · Austin 2-Week Program Build two or three things for your own work, and show them at Demo Day. $3,999 · Enroll →](/enroll)
+[Jan 11–22 · Austin 2-Week Program Build a website, an AI agent and an automated workflow, and show them at Demo Day. $3,999 · Enroll →](/enroll)
 [Feb 11–12 · Bay Area 2-Day Workshop for Medtech A Thursday and Friday for people who work in medical technology. $1,500 · Secure your spot →](/workshop-register#medtech)
 [Feb 26–28 · Austin 3-Day Weekend Workshop Bring a task that eats your week. Leave Sunday with a working app or agent for it. $1,500 · See the weekend →](/workshops)
 
@@ -1225,7 +1225,7 @@ Upcoming dates
 
 January 11–22, Austin
 
-**$3,999** Monday to Friday, 9am–3pm. Build two or three things, with more time on each.
+**$3,999** Monday to Friday, 9am–3pm. Build three things: a live website, an AI agent and an automated workflow.
 
 [Enroll](/enroll) · [See the program](/immersive)
 
@@ -1259,7 +1259,7 @@ Can I come with my business partner or spouse? Yes, and it helps to have someone
 
 Can I send someone from my team, or a few people? Yes. Your company can pay by invoice or PO (email hello@makersquare.ai). For a whole team, we also run private workshops built around your tools.
 
-Should I do the weekend or the 2-week program? Pick the weekend if you can’t step away from work and want one working build. Pick the 2-week program ($3,999) if you want time to build two or three. If you’re unsure, book a call and we’ll tell you which one fits.
+Should I do the weekend or the 2-week program? Pick the weekend if you can’t step away from work and want one working build. Pick the 2-week program ($3,999) if you want time to build three. If you’re unsure, book a call and we’ll tell you which one fits.
 
 What is the refund policy? Full refund up to 14 days before the workshop starts. 50% up to 48 hours before. No refund once it begins.
 
