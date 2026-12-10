@@ -80,58 +80,6 @@ Site · agent · workflow
 
 **John**Founder · Nov 22, 2026 [Read it on Course Report ↗](https://www.coursereport.com/schools/makersquare-school-of-applied-ai#review_145738)
 
-Upcoming classes
-
-### Two weeks, two days, or a weekend.
-
-[Jan 11–22 · Austin 2-Week Program Build two or three things for your own work, and show them at Demo Day. $3,999 · Enroll →](/enroll)
-[Feb 11–12 · Bay Area 2-Day Workshop for Medtech A Thursday and Friday for people who work in medical technology. $1,500 · Secure your spot →](/workshop-register#medtech)
-[Feb 26–28 · Austin 3-Day Weekend Workshop Bring a task that eats your week. Leave Sunday with a working app or agent for it. $1,500 · See the weekend →](/workshops)
-
-For companies
-
-### AI training for your whole team — it starts when you want.
-
-Private 3-day workshops and custom programs start when you want — your tools, your workflows, working automation by the last day. Proposal within 24 hours.
-
-Schedule an Intro Call
-
-[How it works →](/corporate)
-[See a real build →](/case-study-roverpass)
-
-The shift
-
-### The wall just came down.
-
-For fifty years, building software meant being a developer. That wall is gone — like the Berlin Wall came down, the barrier between having an idea and shipping it just fell. If you can describe what you want, you can build it, and automate almost anything you do in a day. No CS degree. No engineering team. Your expertise and the right tools are enough now.
-
-From Cohort 1
-
-### In their words.
-
-Graduated July 17, 2026 · Austin, TX
-
-“
-
-> The jump from simple chatting to programmatic engagement always seemed beyond my reach — but after only 10 days, MakerSquare has helped me over that mountain. Just getting over the barrier of using Claude Code through a terminal was worth the time and expense, but everything else we learned made it truly exceptional!
-
-![Ted Kilgore](images/cohort1/avatar-ted.jpg?v=3)
-
-Ted Kilgore
-
-Executive Leadership Consultant, The HT Group Advisory Services
-
-Posted on LinkedIn
-
-> “I knew I was going to learn cool functionality — that’s why I came in. But I was scared it wouldn’t be as applicable to me. It definitely is. I needed the first week and a half to get the concepts — then it all consolidated into building my own agent. I’d recommend it to everyone.”
-
-![Cameron Dowd](images/cohort1/avatar-cameron.jpg?v=3)
-**Cameron Dowd** · SaaS account executive
-
-Their cohort is done. Yours starts Jan 11.
-
-Book an Intro Call
-
 ![Ted presenting his finished product to a packed room on Cohort 1 Demo Day, July 17](images/cohort1/c1-1067.jpg)
 Demo Day, July 17 — Ted presenting what he built
 
@@ -167,6 +115,31 @@ Demo Night in Austin draws a full house
 
 ![A MakerSquare Cohort 1 student presenting the product they built and deployed](images/cohort1/c1-0950.jpg)
 Week 1: presenting a product that’s already live
+
+Upcoming classes
+
+### Two weeks, two days, or a weekend.
+
+[Jan 11–22 · Austin 2-Week Program Build two or three things for your own work, and show them at Demo Day. $3,999 · Enroll →](/enroll)
+[Feb 11–12 · Bay Area 2-Day Workshop for Medtech A Thursday and Friday for people who work in medical technology. $1,500 · Secure your spot →](/workshop-register#medtech)
+[Feb 26–28 · Austin 3-Day Weekend Workshop Bring a task that eats your week. Leave Sunday with a working app or agent for it. $1,500 · See the weekend →](/workshops)
+
+For companies
+
+### AI training for your whole team — it starts when you want.
+
+Private 3-day workshops and custom programs start when you want — your tools, your workflows, working automation by the last day. Proposal within 24 hours.
+
+Schedule an Intro Call
+
+[How it works →](/corporate)
+[See a real build →](/case-study-roverpass)
+
+The shift
+
+### The wall just came down.
+
+For fifty years, building software meant being a developer. That wall is gone — like the Berlin Wall came down, the barrier between having an idea and shipping it just fell. If you can describe what you want, you can build it, and automate almost anything you do in a day. No CS degree. No engineering team. Your expertise and the right tools are enough now.
 
 Cohort 2 · Built in two weeks
 
