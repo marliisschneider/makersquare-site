@@ -358,6 +358,12 @@
       "permanent": true
     }
   ],
+  "rewrites": [
+    {
+      "source": "/:s([A-Za-z]+-?[Aa]nd-?[A-Za-z]+)",
+      "destination": "/api/go?s=:s"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
