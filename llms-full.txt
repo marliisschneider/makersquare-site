@@ -1956,11 +1956,11 @@ Limited · 3 spots available
 
 ## Layoffs are hard. But we got you.
 
-We're offering 3 full scholarships — $4,000 completely free — for people who were laid off in the last 6 months. AI is changing every role. People who learn it now will be ahead.
+We're offering 3 full scholarships — $3,999 completely free — for people who were laid off in the last 6 months. AI is changing every role. People who learn it now will be ahead.
 
 Secure Your Spot
 
-$4,000
+$3,999
 
 full scholarship · completely free
 
@@ -2092,9 +2092,9 @@ Scholarship FAQ
 
 ### Common questions.
 
-What scholarships do you offer? Three. The Service Scholarship takes $500 off tuition ($3,999 to $3,499) for military, first responders, and educators. The layoff scholarship covers full tuition for people laid off in the last 6 months, with 3 spots. And if tuition is out of reach for any other reason, you can apply for a full scholarship. [Apply for a full scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
+What scholarships do you offer? Three. The Service Scholarship takes $500 off tuition ($3,999 to $3,499) for military, first responders, and educators. The layoff scholarship covers full tuition for people laid off in the last 6 months, with 3 spots. And the low-income scholarship is for anyone who can't afford tuition: you tell us how much help you need. [Apply for a low-income scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
 
-I can't afford tuition. Can I still apply? Yes. Fill out a short form with your contact info and two questions: why improving your AI skills matters to you, and what you want to accomplish once you've learned them. Our team reads every application and follows up by email. [Apply for a full scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
+I can't afford tuition. Can I still apply? Yes. Apply for the low-income scholarship. The short form asks for your contact info, how much of a scholarship you need, why improving your AI skills matters to you, and what you want to accomplish once you've learned them. Our team reads every application and follows up by email. [Apply for a low-income scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
 
 Can I apply for the scholarship and the program at the same time? Yes. Submit the scholarship form and the program enrollment simultaneously. We verify eligibility in parallel.
 
@@ -2106,8 +2106,8 @@ How and when do I pay the discounted tuition? The $500 discount comes off the $3
 
 Can my employer also pay? Yes. The scholarship is stackable with employer reimbursement. Your employer covers the discounted tuition, not the original amount.
 
-Can't afford tuition right now? You can apply for a full scholarship. Answer a few short questions and our team will follow up.
-[Apply for a full scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
+Can't afford tuition right now? Apply for a low-income scholarship and tell us how much help you need. Our team reads every application and will follow up.
+[Apply for a low-income scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
 
 #### Apply for the discount. Then enroll in the program.
 
@@ -2300,8 +2300,8 @@ Yes. Many participants have their employer cover tuition as professional develop
 
 #### Is there a scholarship?
 
-Yes, three. The $500 Service Scholarship is for military veterans, active duty service members, first responders, and educators: tuition drops from $3,999 to $3,499, and we verify within 2 business days. A full-tuition scholarship is open to people laid off in the last 6 months (3 spots). And if tuition is out of reach for any other reason, you can apply for a full scholarship. [See the scholarships →](/scholarship)
-[Apply for a full scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
+Yes, three. The $500 Service Scholarship is for military veterans, active duty service members, first responders, and educators: tuition drops from $3,999 to $3,499, and we verify within 2 business days. A full-tuition scholarship is open to people laid off in the last 6 months (3 spots). And anyone who can't afford tuition can apply for a low-income scholarship and tell us how much help they need. [See the scholarships →](/scholarship)
+[Apply for a low-income scholarship →](https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform)
 
 #### Are there any additional fees beyond tuition?
 
