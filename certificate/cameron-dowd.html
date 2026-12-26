@@ -149,7 +149,8 @@ body::before {
   pointer-events: none;
 }
 
-.cert-scale { transform-origin: top center; }
+.cert-fit { width: 100%; max-width: 1050px; }
+.cert-scale { width: 1050px; transform-origin: top left; }
 
 /* ── CERTIFICATE SHELL ── */
 .cert {
@@ -350,6 +351,7 @@ body::before {
 
 @media print {
   body { background: none; padding: 0; margin: 0; min-height: unset; display: block; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cert-fit { width: auto; max-width: none; height: auto !important; overflow: visible !important; }
   .cert-scale { transform: none !important; }
   .cert { width: 100vw; height: 100vh; box-shadow: none; border-radius: 0; animation: none; }
   .cert::after { display: none; }
@@ -363,6 +365,7 @@ body::before {
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
+<div class="cert-fit" id="certFit">
 <div class="cert-scale" id="certScale">
 <div class="cert">
 
@@ -454,6 +457,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </div>
 </div>
+</div>
 
 <div class="cert-actions">
   <button type="button" class="cert-btn cert-btn--primary" onclick="window.print()">
@@ -473,8 +477,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script>
 (function(){
-  var el = document.getElementById('certScale');
-  function fit(){ var s = Math.min(1, (window.innerWidth - 32) / 1050); el.style.transform = 'scale(' + s + ')'; el.style.marginBottom = s < 1 ? (-(1 - s) * 742) + 'px' : '0'; }
+  var box = document.getElementById('certFit'), el = document.getElementById('certScale');
+  /* Size from the wrapper, not window.innerWidth: on phones the unscaled 1050px certificate widened the page, which inflated innerWidth and threw the scale off. The wrapper clips the layout box so the page stays phone-width. */
+  function fit(){ var s = Math.min(1, box.clientWidth / 1050); el.style.transform = 'scale(' + s + ')'; box.style.height = s < 1 ? (742 * s) + 'px' : ''; box.style.overflow = s < 1 ? 'hidden' : ''; }
   fit(); window.addEventListener('resize', fit);
 })();
 </script>

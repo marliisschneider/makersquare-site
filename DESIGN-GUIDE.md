@@ -134,6 +134,6 @@ Use at most 2–3 dark sections per page. A page should read mostly light.
 2. **CTA casing:** 10 buttons say "Schedule an Intro Call" or "Schedule an intro call" instead of "Schedule An Intro Call"; 2 say "Book an Intro Call".
 3. **`var(--cream)`** is used on pages (e.g. `ai-training-austin.html`) but never defined, so those sections lose their background. 20 more places hard-code #f5f4f0.
 4. **`font-family:'Fustat', sans-serif`** hard-coded 6 times instead of the token.
-5. **Homepage on phones:** a large gap opens between "You already know your" and "industry." in the H1, and the chat bubble covers the dates row near the bottom of the first screen.
+5. ~~**Homepage on phones:** a large gap opens between "You already know your" and "industry." in the H1, and the chat bubble covers the dates row near the bottom of the first screen.~~ Fixed Dec 26 2026 (H1 line-height + smaller 52px bubble on phones; see "Mobile audit fixes" block at the end of `css/style.css`).
 6. Two hero styles (light and dark) are mixed without a rule. Section 6 now sets one.
-7. At 820px wide the footer overflows by 4px (horizontal scroll) on every page, including the homepage.
+7. ~~At 820px wide the footer overflows by 4px (horizontal scroll) on every page, including the homepage.~~ Fixed Dec 26 2026 (3-column footer at 769–1024px).

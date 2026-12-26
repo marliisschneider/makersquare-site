@@ -39,3 +39,40 @@ body.cm-modal-open { overflow: hidden; }
 .nav-hamburger{min-width:48px;min-height:48px;align-items:center;justify-content:center}
 .hero-cta-mobile{display:none}
 @media (max-width:768px){.page-hero-grid>*{min-width:0}.page-hero-visual{max-width:100%}.page-hero-grid h1{overflow-wrap:break-word}.mal-in,.mal-out{white-space:normal!important}.aios-grid{grid-template-columns:1fr!important}.hero-cta-mobile{display:block;margin-top:var(--s5)}}
+
+/* Mobile audit fixes (Dec 26 2026) */
+/* Code blocks scroll inside their own box instead of widening the whole page on phones */
+pre{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.step-content{min-width:0}
+/* iPad portrait (769-1024px): the 5-column footer overflowed the screen by 4-13px on every page */
+@media (min-width:769px) and (max-width:1024px){.footer-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s7)}.footer-brand{grid-column:1/-1}}
+/* Open mobile menu: hamburger turns into an X, chat bubble stops covering the menu */
+.nav-hamburger span{transform-origin:center}
+body:has(.mobile-menu.open) .nav-hamburger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body:has(.mobile-menu.open) .nav-hamburger span:nth-child(2){opacity:0}
+body:has(.mobile-menu.open) .nav-hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+body:has(.mobile-menu.open) #msc-bubble{display:none}
+@media (max-width:768px){
+  /* iOS Safari zooms the page when a text input under 16px is focused (chat widget, idea generator) */
+  body #msc-in,body .mi-in{font-size:16px}
+  /* Chat: smaller bubble so it covers less copy; panel fits above the on-screen keyboard */
+  body #msc-bubble{width:52px;height:52px;right:14px;bottom:14px}
+  body #msc-panel{bottom:76px;max-height:min(610px,calc(100dvh - 96px))}
+  /* Hero headline: the small first line inherited the big line's line-height and letter-spacing (big gap, cramped letters) */
+  .hero-setup{display:block;line-height:1.2;letter-spacing:-0.025em;margin-bottom:6px}
+  .hero-setup + br{display:none}
+  /* Hero next-date rows: flow as one sentence so "See the details" doesn't wrap into a narrow column */
+  .hero-next{display:block!important;line-height:1.55}
+  .hero-next>span:first-child{margin-right:8px;vertical-align:1px}
+  .hero-next a{white-space:nowrap}
+  /* Hero mockup: floating cards were pushed past the screen edge and cut off */
+  .hero-visual .floating-card--1,.hero-visual .floating-card--3{right:0}
+  .hero-visual .floating-card--2{left:0}
+  /* "Built by operators" strip: stack cleanly, drop the vertical dividers */
+  .operators-strip{justify-content:flex-start!important;gap:var(--s4)!important}
+  .operators-strip>div[style*="width:1px"]{display:none}
+  .operators-strip>*{width:100%}
+  /* Footer: small links get a finger-sized tap area */
+  .footer-bottom-links a{display:inline-block;padding:10px 6px}
+  .footer-contact-email{padding:8px 0}
+}
