@@ -1,11 +1,11 @@
-// /api/medtech: serves the password-gated /medtech pages (landing + assessment).
+// /api/medtech: serves the password-gated /medtech pages (landing, assessment, stats).
 // This repo is public, so the pages are stored encrypted (api/_medtech-pages.js, built from MakerSquare-Ops/medtech-site).
 // The password unlocks a key; the key lives in an HttpOnly cookie and decrypts the page on each request.
 import { scryptSync, createHash, createDecipheriv } from 'node:crypto';
 import PAGES, { VERIFIER } from './_medtech-pages.js';
 
 const COOKIE = 'mt';
-const PATHS = { landing: '/medtech', assessment: '/medtech/assessment' };
+const PATHS = { landing: '/medtech', assessment: '/medtech/assessment', stats: '/medtech/stats' };
 const derive = (pw) => scryptSync(String(pw).trim().toLowerCase(), 'mks-medtech-2027', 32, { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 }).toString('hex');
 const valid = (hex) => /^[0-9a-f]{64}$/.test(hex) && createHash('sha256').update(hex).digest('hex') === VERIFIER;
 const cookieKey = (req) => (String(req.headers.cookie || '').match(/(?:^|;\s*)mt=([0-9a-f]{64})/) || [])[1] || '';
@@ -32,7 +32,7 @@ ${error ? '<p class="e">That password didn\'t work. Please try again.</p>' : ''}
 }
 
 export default function handler(req, res) {
-  const page = req.query?.p === 'assessment' ? 'assessment' : 'landing';
+  const page = PATHS[req.query?.p] ? req.query.p : 'landing';
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('Content-Type', 'text/html; charset=utf-8');

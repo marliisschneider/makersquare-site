@@ -368,6 +368,10 @@
       "destination": "/api/medtech?p=assessment"
     },
     {
+      "source": "/medtech/stats",
+      "destination": "/api/medtech?p=stats"
+    },
+    {
       "source": "/:s([A-Za-z]+-?[Aa]nd-?[A-Za-z]+)",
       "destination": "/api/go?s=:s"
     }
