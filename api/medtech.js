@@ -21,14 +21,15 @@ function gate(page, error) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Private page | MakerSquare</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fustat:wght@700;800&family=Inter:wght@400;600&display=swap">
-<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f7f7fb;font:16px/1.6 Inter,-apple-system,Arial,sans-serif;color:#1a1a2e;padding:20px;box-sizing:border-box}
-form{background:#fff;border:1px solid rgba(24,24,73,.07);border-radius:20px;padding:32px;max-width:400px;width:100%;box-shadow:0 8px 30px rgba(24,24,73,.06)}
-img{height:38px;display:block;margin-bottom:22px}h1{font:800 1.5rem Fustat,Arial,sans-serif;color:#181849;margin:0 0 6px}p{margin:0 0 18px;color:#6b6b8d;font-size:.95rem}
-label{display:block;font-weight:600;color:#181849;margin-bottom:6px}input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;min-height:52px;border:1.5px solid #c3cbe6;border-radius:12px;padding:12px 14px}
-input:focus{outline:0;border-color:#403DD8;box-shadow:0 0 0 3px #ECF0FD}button{margin-top:16px;width:100%;min-height:52px;border:0;border-radius:12px;background:#403DD8;color:#fff;font:700 1rem Fustat,Arial,sans-serif;cursor:pointer}
-.e{color:#8f2a2a;background:#fdf2f2;border-radius:10px;padding:10px 12px;font-size:.9rem;margin:0 0 14px}</style></head>
-<body><form method="post" action="${PATHS[page]}"><img src="/images/makersquare-logo-on-light.png" alt="MakerSquare" width="1160" height="300"><h1>This page is private</h1><p>Enter the password you were given to continue.</p>
-${error ? '<p class="e">That password didn\'t work. Please try again.</p>' : ''}<label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" autocapitalize="none" autofocus required><button>Continue</button></form></body></html>`;
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#181849;font:16px/1.5 Inter,-apple-system,Arial,sans-serif;color:#fff;padding:24px;box-sizing:border-box}
+form{max-width:340px;width:100%}img{height:34px;width:auto;display:block;margin:0 0 28px}
+h1{font:800 1.6rem Fustat,Arial,sans-serif;margin:0 0 18px}
+input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;min-height:52px;border:1.5px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.08);color:#fff}
+input::placeholder{color:rgba(255,255,255,.55)}input:focus{outline:0;border-color:#9fa6ff;box-shadow:0 0 0 3px rgba(159,166,255,.3)}
+button{margin-top:12px;width:100%;min-height:52px;border:0;border-radius:12px;background:#fff;color:#181849;font:700 1rem Fustat,Arial,sans-serif;cursor:pointer}
+.e{color:#ffc9c9;margin:0 0 12px;font-size:.95rem}</style></head>
+<body><form method="post" action="${PATHS[page]}"><img src="/images/makersquare-logo-on-dark.png" alt="MakerSquare" width="1160" height="300"><h1>Private page</h1>
+${error ? '<p class="e">Wrong password. Try again.</p>' : ''}<input id="pw" name="password" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" autocapitalize="none" autofocus required><button>Enter</button></form></body></html>`;
 }
 
 export default function handler(req, res) {
