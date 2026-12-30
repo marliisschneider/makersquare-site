@@ -19,7 +19,7 @@ for(var k=0;k<evts.length;k++){w.addEventListener(evts[k],load,opts);}
 t=w.setTimeout(load,3500);})(window,document,'script','dataLayer','GTM-MJTW9WQ3');</script>
 <!-- End Google Tag Manager -->
 <title>Scholarships | MakerSquare AI Program</title>
-<meta name="description" content="MakerSquare offers scholarships for people who were laid off and for those who have served — military, first responders, and educators.">
+<meta name="description" content="Three MakerSquare scholarships: layoff and low-income scholarships where you choose your discount, up to full tuition, and $500 off for military, first responders, and educators.">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -28,11 +28,11 @@ t=w.setTimeout(load,3500);})(window,document,'script','dataLayer','GTM-MJTW9WQ3'
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.makersquare.ai/scholarship">
 <meta property="og:title" content="AI Bootcamp Scholarship | MakerSquare Austin">
-<meta property="og:description" content="Tuition discount for military, first responders, and educators. Simple verification. Stackable with employer reimbursement.">
+<meta property="og:description" content="Layoff and low-income scholarships up to the full $3,999, plus $500 off for military, first responders, and educators.">
 <meta property="og:image" content="https://www.makersquare.ai/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Bootcamp Scholarship | MakerSquare Austin">
-<meta name="twitter:description" content="Tuition discount for military, first responders, and educators. Simple verification. Stackable with employer reimbursement.">
+<meta name="twitter:description" content="Layoff and low-income scholarships up to the full $3,999, plus $500 off for military, first responders, and educators.">
 <meta name="twitter:image" content="https://www.makersquare.ai/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -318,41 +318,65 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </ol>
 </nav>
 
-<!-- LAYOFF SCHOLARSHIP HERO -->
-<section class="section" style="background:var(--navy);padding-top:var(--s10);padding-bottom:var(--s10);">
+<!-- SCHOLARSHIPS OVERVIEW (Shaan 2026-12-30: show all three at the top, not just the layoff one) -->
+<style>
+.sch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5);margin-top:var(--s7);}
+.sch-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-xl);padding:var(--s6);display:flex;flex-direction:column;}
+.sch-card h2{font-size:1.25rem;color:#fff;margin:0 0 6px;}
+.sch-card .sch-who{font-size:0.85rem;color:rgba(255,255,255,0.6);margin:0 0 var(--s4);}
+.sch-card .sch-amt{font-family:var(--font-display);font-size:1.7rem;font-weight:800;color:#fff;line-height:1.1;}
+.sch-card .sch-note{font-size:0.8rem;color:rgba(255,255,255,0.5);margin:4px 0 var(--s5);}
+.sch-card .btn{margin-top:auto;align-self:flex-start;}
+.sch-tag{display:inline-block;font-size:0.7rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--sky);margin-bottom:var(--s2);}
+.sch-card--feature{border-color:rgba(129,170,251,0.5);background:rgba(83,142,229,0.12);}
+@media (max-width:860px){.sch-grid{grid-template-columns:1fr;gap:10px;margin-top:var(--s5);}
+.sch-card{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:14px 16px;}
+.sch-card .sch-tag{display:none;}.sch-card h2{font-size:1.02rem;margin:0;grid-column:1;}
+.sch-card .sch-who{font-size:0.78rem;margin:2px 0 0;grid-column:1;}
+.sch-card .sch-amt{font-size:1rem;grid-column:1;margin-top:4px;color:var(--sky);}
+.sch-card .sch-note{display:none;}
+.sch-card .btn{grid-column:2;grid-row:1 / span 3;margin:0;align-self:center;padding:10px 16px;font-size:0.85rem;}
+#scholarships{padding-top:var(--s7)!important;}#scholarships .sch-intro{font-size:0.9rem;}}
+</style>
+<section id="scholarships" class="section" style="background:var(--navy);padding-top:var(--s9);padding-bottom:var(--s9);">
   <div class="container">
-    <div class="page-hero-grid">
-      <div>
-        <div class="section-label reveal" style="color:var(--sky);">Limited &middot; 3 spots available</div>
-        <h1 class="reveal" style="font-size:clamp(2rem,4vw,3.4rem);color:#fff;">
-          Layoffs are hard.<br>
-          <span style="background:linear-gradient(135deg,#403DD8,#538EE5,#81AAFB);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">But we got you.</span>
-        </h1>
-        <p class="reveal" style="color:rgba(255,255,255,0.6);max-width:560px;">Laid off in the last 6 months? Apply and tell us how much of a discount you need, anywhere from a few dollars to the full $3,999. Whatever you request, we'll do our best to provide it. AI is changing every role. People who learn it now will be ahead.</p>
-        <div class="reveal" style="margin-top:var(--s7);">
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform" target="_blank" rel="noopener" class="btn btn-primary">Apply for the Scholarship</a>
-        </div>
+    <div class="section-label reveal" style="color:var(--sky);">3 scholarships &middot; tuition is $3,999</div>
+    <h1 class="reveal" style="font-size:clamp(2rem,4vw,3.2rem);color:#fff;">Scholarships for the <span style="background:linear-gradient(135deg,#403DD8,#538EE5,#81AAFB);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">MakerSquare AI program.</span></h1>
+    <p class="sch-intro" style="color:rgba(255,255,255,0.6);max-width:620px;">Pick the one that fits you. For the layoff and low-income scholarships, you tell us how much of a discount you need, from a few dollars to the full $3,999, and we'll do our best to provide it.</p>
+    <div class="sch-grid">
+      <div class="sch-card sch-card--feature">
+        <span class="sch-tag">3 spots</span>
+        <h2>Layoff Scholarship</h2>
+        <p class="sch-who">Laid off in the last 6 months. Layoffs are hard, and we've got you.</p>
+        <div class="sch-amt">Up to $3,999 off</div>
+        <p class="sch-note">You choose the amount</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform" target="_blank" rel="noopener" class="btn btn-primary">Apply</a>
       </div>
-      <div class="page-hero-visual reveal">
-        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:var(--r-xl);padding:var(--s7);">
-          <div style="font-family:var(--font-display);font-size:3rem;font-weight:800;color:#fff;line-height:1;">Up to $3,999</div>
-          <div style="font-size:0.8rem;color:rgba(255,255,255,0.4);margin-bottom:var(--s6);">off tuition &middot; you choose the amount</div>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.7);font-size:0.85rem;"><span style="color:#22C55E;">✓</span> Full program access</div>
-            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.7);font-size:0.85rem;"><span style="color:#22C55E;">✓</span> Ask for what you need, a few dollars or full tuition</div>
-            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.7);font-size:0.85rem;"><span style="color:#22C55E;">✓</span> For people laid off in the last 6 months</div>
-          </div>
-          <div style="margin-top:var(--s6);padding-top:var(--s5);border-top:1px solid rgba(255,255,255,0.08);font-size:0.75rem;color:rgba(255,255,255,0.3);">3 spots only &middot; Apply by Jan 2 for the Jan 11 cohort, or Feb 19 for the Feb 27 cohort (11:59 PM CST)</div>
-        </div>
+      <div class="sch-card">
+        <span class="sch-tag">Open to anyone</span>
+        <h2>Low-Income Scholarship</h2>
+        <p class="sch-who">For anyone who can't afford full tuition right now.</p>
+        <div class="sch-amt">Up to $3,999 off</div>
+        <p class="sch-note">You choose the amount and tell us why</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfo4NFc3tD966Zwnm4tJXKYzH0At1RjZ6BOc8cOoHnUdfzadg/viewform" target="_blank" rel="noopener" class="btn btn-primary">Apply</a>
+      </div>
+      <div class="sch-card">
+        <span class="sch-tag">Verified in 2 business days</span>
+        <h2>Service Scholarship</h2>
+        <p class="sch-who">Military, veterans, first responders, and educators.</p>
+        <div class="sch-amt">$500 off</div>
+        <p class="sch-note">Tuition drops to $3,499</p>
+        <a href="#service" class="btn btn-primary">See details</a>
       </div>
     </div>
+    <p class="reveal" style="font-size:0.8rem;color:rgba(255,255,255,0.45);margin-top:var(--s5);">Deadlines for all three (11:59 PM CST): January 2 for the January 11 cohort, February 19 for the February 27 cohort.</p>
   </div>
 </section>
 
 <!-- SECTION DIVIDER -->
-<div style="background:var(--light-bg);padding:var(--s9) 0 var(--s6);text-align:center;">
+<div id="service" style="background:var(--light-bg);padding:var(--s9) 0 var(--s6);text-align:center;">
   <div class="container">
-    <div class="section-label" style="justify-content:center;margin-bottom:var(--s3);">Also available</div>
+    <div class="section-label" style="justify-content:center;margin-bottom:var(--s3);">Details</div>
     <h2 style="font-size:clamp(1.4rem,2.5vw,2rem);">Service Scholarship</h2>
     <p style="color:var(--text-secondary);max-width:480px;margin:var(--s3) auto 0;">$500 off tuition for military, first responders, and educators.</p>
   </div>
@@ -563,7 +587,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h3>Apply for the discount. <span class="text-accent">Then enroll in the program.</span></h3>
       <p>We confirm eligibility within 2 business days. For the January 11 cohort, apply by January 2 at 11:59 PM CST. For the February 27 cohort, apply by February 19 at 11:59 PM CST.</p>
       <div style="display:flex;gap:var(--s3);justify-content:center;flex-wrap:wrap;">
-        <a href="#" onclick="document.querySelector('.section--alt .section-label').scrollIntoView({behavior:'smooth'});return false;" class="btn btn-primary btn-lg btn-arrow">Apply for discount </a>
+        <a href="#scholarships" class="btn btn-primary btn-lg btn-arrow">Choose a scholarship </a>
         <a href="/enroll" class="btn btn-ghost btn-lg btn-arrow">Enroll in the program </a>
       </div>
     </div>
