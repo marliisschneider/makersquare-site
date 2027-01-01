@@ -23,7 +23,7 @@ Edit `cohorts.json`, then run `node scripts/cohorts.mjs`. That fills every `<!--
 
 Change the lines it lists, then run it again until the old date is gone. The pages that usually need it:
 
-- **scholarship.html**: top deadline line under the 3 cards, Service step 01, both FAQs, the bottom box, final call to action. Class names are written out ("January 11 cohort", "February 27 weekend course").
+- **scholarship.html**: top deadline line under the 3 cards, Service step 01, both FAQs, the bottom box, final call to action. Class names are written out ("January 11 cohort", "February 26-28 weekend course").
 - **faq.html**: scholarship answer (visible and JSON-LD at the top), tuition answer.
 - **workshops.html, workshop-register.html**: weekend course dates; the Stripe links switch by date in the register page's JavaScript. Dated promos carry `data-ends="<ISO date>"` so `js/ms-workshops.js` hides them once past.
 - **index.html, enroll.html, immersive.html, pricing.html**: text around the stamped spots.
